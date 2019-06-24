@@ -1,4 +1,4 @@
-# Welcome to the MyREPO wiki!
+## Welcome to the MyREPO wiki!
 ***
 
 ### 1. Download distributive
@@ -22,6 +22,7 @@
 
 ### 6. Configure local config 
 `$ git config user.name "Name of user"`
+
 `$ git config  user.email "user@email.com"`
 
 
