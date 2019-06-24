@@ -6,6 +6,7 @@
 
 ### 2. Check version
 `$ git --version`
+
 (Example: git version 2.22.0.windows.1)
  
 ### 3. Configure global config
