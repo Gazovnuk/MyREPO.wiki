@@ -3,7 +3,7 @@ Welcome to the MyREPO wiki!
 
 2. Check version -> 
 $git --version
-(git version 2.22.0.windows.1)
+(Example: git version 2.22.0.windows.1)
 
 3. Configure global config -> 
 $git config --global user.name "Name of user"
