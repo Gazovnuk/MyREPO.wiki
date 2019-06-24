@@ -1,6 +1,6 @@
 # Welcome to the MyREPO wiki!
 ### 1. Download distributive
-https://git-scm.com
+[https://git-scm.com](https://git-scm.com)
 
 ### 2. Check version 
 $git --version
