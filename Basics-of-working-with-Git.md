@@ -17,7 +17,7 @@
 ### 4. Make directory for project
 `$ mkdir git-sample`
 
-### 5.Go to the folder
+### 5. Go to the folder
 `$ cd git-sample`
 
 ### 6. Configure local config 
